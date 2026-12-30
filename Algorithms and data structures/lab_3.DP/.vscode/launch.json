@@ -1,0 +1,14 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "C/C++ Runner: Debug Session",
+      "type": "lldb",
+      "request": "launch",
+      "args": [],
+      "cwd": "/Users/kosherjew/ITMO/Алгоритмы и структуры данных/Лабы/lab_3.DP",
+      "program": "/Users/kosherjew/ITMO/Алгоритмы и структуры данных/Лабы/lab_3.DP/build/testD",
+      "preLaunchTask": "Build taskD"
+    }
+  ]
+}

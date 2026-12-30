@@ -1,0 +1,10 @@
+cmake_minimum_required(VERSION 3.10)
+project(lb1.sort CXX)
+set(CMAKE_CXX_STANDART 17)
+set(CMAKE_CXX_STANDART_REQUIRED ON)
+add_executable(testA taska.cpp)
+add_executable(testB taskb.cpp)
+add_executable(testC taskc.cpp)
+add_executable(testD taskd.cpp)
+# add_executable(testE taske.cpp)
+

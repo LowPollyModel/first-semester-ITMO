@@ -1,0 +1,21 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Build taskD",
+      "type": "process",
+      "command": "clang++",
+      "args": [
+        "-std=c++17",
+        "-O2",
+        "-g",
+        "/Users/kosherjew/ITMO/Алгоритмы и структуры данных/Лабы/lab_3.DP/taskD.cpp",
+        "-o",
+        "/Users/kosherjew/ITMO/Алгоритмы и структуры данных/Лабы/lab_3.DP/build/testD"
+      ],
+      "problemMatcher": [
+        "$gcc"
+      ]
+    }
+  ]
+}

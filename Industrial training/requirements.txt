@@ -1,0 +1,2 @@
+# Only needed to export the optional Excel workbook.
+openpyxl>=3.1,<4

@@ -1,0 +1,7 @@
+/Users/kosherjew/ITMO/Алгоритмы и структуры данных/Лабы/lab_3.DP/build/CMakeFiles/testA.dir
+/Users/kosherjew/ITMO/Алгоритмы и структуры данных/Лабы/lab_3.DP/build/CMakeFiles/testB.dir
+/Users/kosherjew/ITMO/Алгоритмы и структуры данных/Лабы/lab_3.DP/build/CMakeFiles/testC.dir
+/Users/kosherjew/ITMO/Алгоритмы и структуры данных/Лабы/lab_3.DP/build/CMakeFiles/testD.dir
+/Users/kosherjew/ITMO/Алгоритмы и структуры данных/Лабы/lab_3.DP/build/CMakeFiles/testE.dir
+/Users/kosherjew/ITMO/Алгоритмы и структуры данных/Лабы/lab_3.DP/build/CMakeFiles/edit_cache.dir
+/Users/kosherjew/ITMO/Алгоритмы и структуры данных/Лабы/lab_3.DP/build/CMakeFiles/rebuild_cache.dir

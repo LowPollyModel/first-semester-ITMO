@@ -1,0 +1,6 @@
+/Users/kosherjew/ITMO/Алгоритмы и структуры данных/Лабы/lab_2. Heap/build/CMakeFiles/testA.dir
+/Users/kosherjew/ITMO/Алгоритмы и структуры данных/Лабы/lab_2. Heap/build/CMakeFiles/testB.dir
+/Users/kosherjew/ITMO/Алгоритмы и структуры данных/Лабы/lab_2. Heap/build/CMakeFiles/testC.dir
+/Users/kosherjew/ITMO/Алгоритмы и структуры данных/Лабы/lab_2. Heap/build/CMakeFiles/testD.dir
+/Users/kosherjew/ITMO/Алгоритмы и структуры данных/Лабы/lab_2. Heap/build/CMakeFiles/edit_cache.dir
+/Users/kosherjew/ITMO/Алгоритмы и структуры данных/Лабы/lab_2. Heap/build/CMakeFiles/rebuild_cache.dir
