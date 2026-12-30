@@ -1,6 +1,6 @@
 # ITMO — First semester of the first year
 
-This repository contains my laboratory work and projects completed during my first semester at ITMO University (2026).
+This repository contains my laboratory work and projects completed during my first semester at ITMO University (2026)!
 
 ## Repository Structure
 
